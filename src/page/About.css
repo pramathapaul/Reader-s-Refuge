@@ -1,0 +1,59 @@
+:root {
+    --text-color: #111;
+    --bg-color: #b9b3a9;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+  
+  .container {
+    width: 100%;
+  }
+  
+  section:not(#sectionPin) {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    padding: 50px 10vw;
+    place-items: center;
+  }
+  
+  h1 {
+    font-size: 4rem;
+    position: absolute;
+    top: 10vw;
+    left: 10vw;
+    color: var(--text-color);
+    span {
+      display: block;
+    }
+  }
+  
+  h2 {
+    font-size: 2rem;
+    color: var(--bg-color);
+  }
+  
+  #sectionPin {
+    height: 100vh;
+    display: flex;
+    background: var(--text-color);
+    color: var(--bg-color);
+  }
+  
+  .pin-wrap {
+    height: 100vh;
+    display: flex;
+    padding: 50px 10vw;
+  }
+  
+  img {
+    height: 80vh;
+    object-fit: cover;
+  }
+  
+  .credit a {
+    color: var(--text-color);
+  }
+  
